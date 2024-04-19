@@ -10,7 +10,9 @@ PWAM augments commands which typically require password inputs.
 
 When you use the */register* or */changepassword* command, PWAM suggests a securely generated password.
 
-For the */login* command, PWAM will automatically suggest your existing password if it has been previously saved. If you accept the suggested password or enter your own, the password currently saved for that server in the PWAM database will be updated.
+For the */login* command, PWAM will automatically suggest your existing password if it has been previously saved.
+
+If you enter your own password when using mentioned commands, the password currently saved for that server in the PWAM database will be updated.
 
 PWAM suggests the password in a masked form, e.g., `12***`, ensuring that the password remains confidential.
 
