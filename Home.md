@@ -16,7 +16,7 @@ If you enter your own password when using mentioned commands, the password curre
 
 PWAM suggests the password in a masked form, e.g., `12***`, ensuring that the password remains confidential.
 
-PWAM uses Command Data packets ([see wiki.vg](https://wiki.vg/Command_Data)) to identify applicable commands. If such data is not available, PWAM will register all known commands to cover potential needs, though they may be recognized by the server.
+PWAM uses Command Data packets ([see wiki.vg](https://wiki.vg/Command_Data)) to identify applicable commands. If such data is not available, PWAM will register all known commands to cover potential needs, though they may not be recognized by the server.
 
 All passwords stored in a local SQLite database located in your Minecraft directory (`pwam.db`).
 
