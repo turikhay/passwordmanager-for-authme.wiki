@@ -8,7 +8,7 @@ It reduces the risks associated with reusing the same password on multiple serve
 
 PWAM augments commands which typically require password inputs.
 
-When you use the */register* or */changepassword* command, PWAM suggests a securely generated password.
+When you use the */register* or */changepassword* command, PWAM suggests a securely generated password with 12 alphanumeric characters by default.
 
 For the */login* command, PWAM will automatically suggest your existing password if it has been previously saved.
 
